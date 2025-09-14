@@ -1,0 +1,19 @@
+{
+  "$schema": "https://unpkg.com/knip@5/schema.json",
+  "entry": ["src/main.ts", "src/**/*.spec.ts", "src/**/*.test.ts"],
+  "project": ["src/**/*.ts", "!src/**/*.spec.ts", "!src/**/*.test.ts"],
+  "ignore": [
+    "dist/**",
+    "node_modules/**",
+    "coverage/**",
+    ".vscode/**",
+    "*.log",
+    "*.tsbuildinfo",
+    "scripts/**",
+    "database/**"
+  ],
+  "ignoreBinaries": ["docker", "podman", "docker-compose", "podman-compose"],
+  "ignoreDependencies": ["tsconfig-paths"],
+  "ignoreExportsUsedInFile": true,
+  "includeEntryExports": true
+}

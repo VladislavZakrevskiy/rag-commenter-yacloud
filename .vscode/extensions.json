@@ -1,0 +1,58 @@
+{
+  "recommendations": [
+    // ===== Основные расширения для TypeScript/NestJS =====
+    "ms-vscode.vscode-typescript-next",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+
+    // ===== NestJS специфичные =====
+    "formulahendry.auto-rename-tag",
+    "bradlc.vscode-tailwindcss",
+    "ms-vscode.vscode-json",
+
+    // ===== Разработка =====
+    "ms-vscode.vscode-npm-script",
+    "christian-kohler.path-intellisense",
+    "ms-vscode.vscode-typescript-tslint-plugin",
+
+    // ===== Git =====
+    "eamodio.gitlens",
+    "mhutchie.git-graph",
+
+    // ===== Docker =====
+    "ms-azuretools.vscode-docker",
+
+    // ===== Базы данных =====
+    "ms-mssql.mssql",
+    "ckolkman.vscode-postgres",
+
+    // ===== Утилиты =====
+    "ms-vscode.hexdump",
+    "redhat.vscode-yaml",
+    "ms-vscode.vscode-json",
+    "streetsidesoftware.code-spell-checker",
+
+    // ===== Telegram Bot разработка =====
+    "ms-vscode.vscode-json",
+    "redhat.vscode-xml",
+
+    // ===== Markdown =====
+    "yzhang.markdown-all-in-one",
+    "davidanson.vscode-markdownlint",
+
+    // ===== Тестирование =====
+    "orta.vscode-jest",
+    "ms-vscode.test-adapter-converter",
+
+    // ===== Качество кода =====
+    "sonarsource.sonarlint-vscode",
+    "ms-vscode.vscode-typescript-next",
+
+    // ===== REST API =====
+    "humao.rest-client",
+    "rangav.vscode-thunder-client"
+  ],
+  "unwantedRecommendations": [
+    "ms-vscode.vscode-typescript-tslint-plugin"
+  ]
+}

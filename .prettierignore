@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Logs
+*.log
+logs/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Package manager files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Coverage reports
+coverage/
+*.lcov
+
+# Database files
+*.db
+*.sqlite
+
+# Docker files
+Dockerfile*
+docker-compose*.yml
+
+# Documentation
+*.md
+
+# Config files that should not be formatted
+.eslintrc.js
+jest.config.js
+webpack.config.js
